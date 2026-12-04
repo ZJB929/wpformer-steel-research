@@ -1,0 +1,10 @@
+source,method,support_q,core_q,tp,pred,gt
+NEU_Oil,aligned,0.98,0.995,8,41,75
+NEU_Oil,shift,0.95,0.99,10,86,75
+NEU_Oil,self,0.98,0.995,9,40,75
+NEU_SDI,aligned,0.98,0.995,2,195,27
+NEU_SDI,shift,0.95,0.99,1,233,27
+NEU_SDI,self,0.98,0.995,1,137,27
+NEU_SPDI,aligned,0.98,0.995,1,147,23
+NEU_SPDI,shift,0.95,0.99,2,171,23
+NEU_SPDI,self,0.98,0.995,1,95,23
